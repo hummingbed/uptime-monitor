@@ -47,7 +47,7 @@ Before installing, ensure you have:
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/uptime-monitor.git
+git clone git@github.com:hummingbed/uptime-monitor.git
 ```
 
 ```bash
